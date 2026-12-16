@@ -5724,7 +5724,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser" "Dinkle DT-55-B01W-XX"
+		(property "Other" "Dinkle DT-55-B01W-XX or partsconnexion CONNEX-80629"
 			(at 337.82 115.57 0)
 			(effects
 				(font
@@ -5849,7 +5849,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cbdd6297-ffec-4bc4-acf0-f9bd3b9bc473")
-		(property "Reference" "R41"
+		(property "Reference" "R42"
 			(at 220.98 173.99 90)
 			(effects
 				(font
@@ -5901,7 +5901,7 @@
 		(instances
 			(project "tubelab_tse-ii_1ch"
 				(path "/a0000000-0000-0000-0000-000000000000"
-					(reference "R41")
+					(reference "R42")
 					(unit 1)
 				)
 			)
