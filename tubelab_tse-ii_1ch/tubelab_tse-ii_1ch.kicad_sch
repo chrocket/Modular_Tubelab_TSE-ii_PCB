@@ -5697,7 +5697,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock_Dinkle:TerminalBlock_Dinkle_DT-55-B01X-06_P10.00mm"
 			(at 337.82 115.57 0)
 			(effects
 				(font
@@ -5706,7 +5706,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/387105308"
+		(property "Datasheet" "https://www.dinkle.com/en/terminal/DT-55-B01W-XX"
 			(at 337.82 115.57 0)
 			(effects
 				(font
@@ -5715,7 +5715,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic screw terminal, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Barrier Terminal Block, 10mm pitch, 6-pos, 1-4ow"
 			(at 337.82 115.57 0)
 			(effects
 				(font
@@ -5724,7 +5724,7 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser" "538-38710-5308"
+		(property "Mouser" "Dinkle DT-55-B01W-XX"
 			(at 337.82 115.57 0)
 			(effects
 				(font
