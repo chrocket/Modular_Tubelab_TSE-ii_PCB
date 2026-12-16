@@ -1,0 +1,5019 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a")
+	(paper "A3")
+	(title_block
+		(title "Tube power supply")
+		(comment 1 "Net-label based reconstruction of the supplied image")
+	)
+	(lib_symbols
+		(symbol "TPS:C"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -0.635 -1.8) (xy -0.635 1.8)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -1.8) (xy 0.635 1.8)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 4.445)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 4.445)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TPS:CP"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "CP"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CP_0_1"
+				(polyline
+					(pts
+						(xy -0.635 -1.8) (xy -0.635 1.8)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -1.8) (xy 0.635 1.8)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "+"
+					(at -2.2 1.8 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(symbol "CP_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 4.445)
+					(name "+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 4.445)
+					(name "-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TPS:D"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "K"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TPS:D_DUAL"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_DUAL"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_DUAL_0_1"
+				(rectangle
+					(start -5.08 -5.08)
+					(end 5.08 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "D_DUAL_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TPS:IC"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "IC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "IC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "IC_0_1"
+				(rectangle
+					(start -7.62 -5.08)
+					(end 7.62 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "IC_1_1"
+				(pin power_out line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "SENSE"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "~{SHDN}"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TPS:R"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -2.54 -1.016)
+					(end 2.54 1.016)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TPS:TERM"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TERM"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TERM_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TERM_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "TPS:TUBE"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TUBE"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TUBE_0_1"
+				(circle
+					(center 0 0)
+					(radius 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TUBE_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Filament Jumpers: 2.5 volts, jump 1 to 4;  5 volts, jump 3 to 4"
+		(exclude_from_sim no)
+		(at 20 14 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "430a501f-32a2-4d85-ac54-06a1069ee779")
+	)
+	(text "R2 is regulator program resistor: 2.5 V is 100 ohm, 5 V is 300 ohm"
+		(exclude_from_sim no)
+		(at 20 8 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "69facfbe-61e8-49b5-85aa-6e515f88559b")
+	)
+	(text "HV winding: T1-RED-1/2/3, CT = T1-RED_YEL;  5 V heater winding: T1-YEL-1/2"
+		(exclude_from_sim no)
+		(at 20 26 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "7e462d5e-869c-45e6-81b9-7fdaf44f5623")
+	)
+	(text "6.3 V heater winding: T1-GRN-1/2, CT = T1-GRN-3"
+		(exclude_from_sim no)
+		(at 20 20 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "a873b082-71fe-490c-acd7-0f66e0b090fc")
+	)
+	(label "BPLUS_IN"
+		(at 204.92 102 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "01e852e9-2aa9-4b97-99e4-30e655772acc")
+	)
+	(label "FIL_RAW"
+		(at 44.92 90 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "071eb110-5f12-4acc-a9e1-c1a6db28bf67")
+	)
+	(label "GND"
+		(at 124.92 90 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "075b211f-3bb0-423f-9e78-75ff31571f3e")
+	)
+	(label "GND"
+		(at 377.46 182 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "0ad93df2-1e78-4c55-851d-8a8085e7f8b9")
+	)
+	(label "BPLUS_IN"
+		(at 204.92 90 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "0d5953fb-8a8f-4075-a0d5-dcd37fd2b74f")
+	)
+	(label "HV_OUT"
+		(at 124.92 102 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "0fd466f0-d1e2-4e7b-8963-2ebd0d11f12c")
+	)
+	(label "GRN1"
+		(at 377.46 47 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "167d91a4-399b-4440-adb5-b753d36c49c8")
+	)
+	(label "GND"
+		(at 215.08 114 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "189eff10-5207-4d38-a1ff-ddc4e4fa7152")
+	)
+	(label "NEGB2"
+		(at 135.08 78 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "18b1b3e5-b589-4b3c-8d4a-263a7df54cd2")
+	)
+	(label "GRN3"
+		(at 377.46 74 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "1b6fe454-93c7-47b6-87e0-33c10f8dd5dc")
+	)
+	(label "6V3_A"
+		(at 44.92 66 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "1f4c7468-3234-4e85-bbf4-b6d00c4ae713")
+	)
+	(label "BPLUS_IN"
+		(at 204.92 30 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "24be352c-1a54-49b4-8928-a10a471d447e")
+	)
+	(label "GND"
+		(at 215.08 42 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "2fccc74e-066f-41ec-ae9d-70b57c84630c")
+	)
+	(label "NEGB1"
+		(at 135.08 90 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "31d004cb-cf24-4915-a7f1-44663b87d481")
+	)
+	(label "BPLUS_IN"
+		(at 204.92 78 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "326e4618-c0ff-45be-ba9a-d8a858fd8324")
+	)
+	(label "BPLUS_IN"
+		(at 377.46 137 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "3425d75e-5a28-4952-89b7-850494ced30f")
+	)
+	(label "GND"
+		(at 215.08 90 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3a643f86-ea6b-4605-b1a8-d80ed5a13d7a")
+	)
+	(label "FIL_RAW"
+		(at 300.16 80 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "41f26ee5-d1a8-445a-a462-ae9858fdecf3")
+	)
+	(label "HV_OUT"
+		(at 204.92 126 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "447d755d-c49e-4437-8142-8a3a1ff585f6")
+	)
+	(label "MOSFET_SUP"
+		(at 204.92 54 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "44c295ad-3022-40a1-b2e5-491e4ee5106c")
+	)
+	(label "GRN3"
+		(at 377.46 65 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "462795ef-be85-473a-8d41-85be3bf595c4")
+	)
+	(label "6V3_B"
+		(at 377.46 38 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "4c4d3c31-02ad-43ce-8fb7-2807eec42360")
+	)
+	(label "GND"
+		(at 215.08 66 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ffa50b6-9ae5-445c-aee5-0cf2b24f2729")
+	)
+	(label "NEGB"
+		(at 135.08 66 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a141c57-d720-4516-8a91-6781a35829c9")
+	)
+	(label "FIL_IN"
+		(at 377.46 20 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "5f971887-4a99-4ce1-8d1e-0bbc0680566e")
+	)
+	(label "HV_OUT"
+		(at 377.46 164 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "6084a89e-c25f-40b7-b087-a7099bf2040f")
+	)
+	(label "RED1"
+		(at 124.92 114 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "6144c73e-d761-4fbb-95e7-d13b204ad090")
+	)
+	(label "GND"
+		(at 377.46 191 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "61f1eda0-a775-4c7f-bb27-f756d60f8af3")
+	)
+	(label "GRN2"
+		(at 282.38 42.54 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "637d6f6a-ff57-4f9f-8a8c-4610dad7d146")
+	)
+	(label "NEGB1"
+		(at 124.92 78 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "6521a5ba-ad1d-485d-9385-dbfc65b8a179")
+	)
+	(label "HV_OUT"
+		(at 297.62 127.46 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "677eb3d5-a37a-4dbf-abbd-ef3a6ecfde29")
+	)
+	(label "NEGB"
+		(at 377.46 101 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "6898ce60-76e3-436e-bd61-cdd4717ba210")
+	)
+	(label "FIL_SENSE"
+		(at 44.92 54 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "6a5ca9e9-6030-4157-bd00-c1b2e178a578")
+	)
+	(label "FIL_RAW"
+		(at 44.92 102 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "6ab299c4-045c-44cd-bb6f-a8ba279950f5")
+	)
+	(label "GND"
+		(at 290 87.62 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "6bf457d2-7592-4409-8779-c30a98420b98")
+	)
+	(label "HV_OUT"
+		(at 377.46 110 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "6c0d3f98-5a4a-40d3-b104-503329ba674b")
+	)
+	(label "GND"
+		(at 215.08 126 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7031cc98-b660-4db9-80b9-530d09b1c43d")
+	)
+	(label "6V3_B"
+		(at 135.08 30 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7099971c-acd5-4387-a744-f91d6384b62d")
+	)
+	(label "GND"
+		(at 215.08 54 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7503281a-62a3-45d2-8dd3-ed42daaa7a72")
+	)
+	(label "HV_OUT"
+		(at 215.08 102 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7841379c-43de-4ace-84bc-2d6a8a2f2ad7")
+	)
+	(label "RED2"
+		(at 377.46 119 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "78c52215-0da9-40e0-b9de-21cada94f8c5")
+	)
+	(label "GND"
+		(at 377.46 83 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "7c40a635-cafa-4c93-b1e7-aa5e81c5c4bf")
+	)
+	(label "GND"
+		(at 215.08 78 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7c460fb9-3787-4b40-8247-ebd873ae7436")
+	)
+	(label "6V3_B"
+		(at 377.46 92 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "7dc4ae3e-fd86-42a7-9958-11faaef35f9f")
+	)
+	(label "6V3_B"
+		(at 44.92 114 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "7f8d9e6d-89a9-4e6e-b4df-2fa32cfdfed2")
+	)
+	(label "FIL_RAW"
+		(at 297.62 40 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "81d36939-e6ff-4000-9906-49aae98f4c7e")
+	)
+	(label "6V3_A"
+		(at 377.46 29 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "85847bff-381a-4e0a-8c32-d031e52cbf90")
+	)
+	(label "FIL_IN"
+		(at 44.92 42 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "85a5adc5-c5a2-4d9b-b39d-a123bdaabc2e")
+	)
+	(label "RED1"
+		(at 377.46 128 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "87b69dee-3a7d-42a5-9381-cfeb824383f3")
+	)
+	(label "HV_OUT"
+		(at 377.46 155 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "91815957-77e3-4686-bed8-5c5fe8887a01")
+	)
+	(label "GND"
+		(at 377.46 200 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "91ce02f9-8c6d-4686-9833-be07bb4b86df")
+	)
+	(label "RED1"
+		(at 282.38 127.46 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "93395c39-633c-48ad-9267-1a4d2ee2f7cd")
+	)
+	(label "GRN2"
+		(at 124.92 42 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "94355035-7b7f-4e6a-8535-579cfe833351")
+	)
+	(label "MOSFET_SUP"
+		(at 204.92 42 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "945ef51c-dc67-4603-9d5f-8b09de248a89")
+	)
+	(label "GRN1"
+		(at 282.38 37.46 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "95279011-fb60-42df-b412-6f3318c025ed")
+	)
+	(label "MOSFET_SUP"
+		(at 215.08 30 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "99d73b35-fa43-41ba-9071-099f5d219f7b")
+	)
+	(label "GND"
+		(at 55.08 102 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b6e5e73-82ab-4cdb-8df7-9e7d03705196")
+	)
+	(label "HV_OUT"
+		(at 297.62 132.54 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9baf6613-8615-4014-9cc6-4b490ba46d00")
+	)
+	(label "NEGB1"
+		(at 135.08 54 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "9feb036b-088d-4740-bc8d-51d6b6da7fbe")
+	)
+	(label "GND"
+		(at 55.08 78 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a465aa75-f378-469f-a530-2c2c4d3b5836")
+	)
+	(label "GRN1"
+		(at 124.92 30 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "a48cc160-c8bd-452e-8083-1299f67ce320")
+	)
+	(label "BPLUS_IN"
+		(at 204.92 66 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "af321290-9a26-4bd2-8fd4-25ed28bff00c")
+	)
+	(label "FIL_SENSE"
+		(at 279.84 80 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "b6228be9-4d4f-4e09-a4e6-472e091124e4")
+	)
+	(label "BPLUS_IN"
+		(at 204.92 114 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "b7c0e958-f073-4593-b5bb-eddacb79aa2c")
+	)
+	(label "YEL2"
+		(at 377.46 173 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "b8a642b6-a8ff-46a8-8d01-3594d31f98a9")
+	)
+	(label "GND"
+		(at 55.08 90 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "bb1a5329-f155-4c12-bb21-f8a8c8409c57")
+	)
+	(label "GND"
+		(at 55.08 114 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c0bffe11-dc22-4e0c-bb7b-c20df9d2e535")
+	)
+	(label "FIL_SENSE"
+		(at 55.08 42 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c754c045-7abb-42ba-850d-e18947e7529c")
+	)
+	(label "GND"
+		(at 55.08 30 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c9347239-0730-4ccb-940c-628be3558d12")
+	)
+	(label "YEL2"
+		(at 282.38 132.54 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "cacbbdf9-2bb2-4fa5-9592-5c701c717e36")
+	)
+	(label "FIL_RAW"
+		(at 300.16 77.46 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "cba7df0a-bca7-480c-aa32-db1921763f37")
+	)
+	(label "NEGB2"
+		(at 135.08 114 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "cdc9040c-02fb-4e2d-bbc4-6bdd890dcb32")
+	)
+	(label "FIL_IN"
+		(at 279.84 77.46 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "d41c5bd5-5803-4e07-bdf5-d54a4e458722")
+	)
+	(label "6V3_B"
+		(at 135.08 42 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d55ef392-be05-4a42-af60-c619e0fe5ccf")
+	)
+	(label "FIL_IN"
+		(at 44.92 30 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "db0ebc5e-ae49-425a-b563-cf0a05260196")
+	)
+	(label "GRN2"
+		(at 377.46 56 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "dd47b7be-6bbe-4625-b1a1-d42cac177ed6")
+	)
+	(label "FIL_RAW"
+		(at 55.08 66 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e209f753-bbf8-414d-9032-f09ba924f260")
+	)
+	(label "GND"
+		(at 124.92 66 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "f2b1c3b5-6ec4-4606-9bd5-59724ff20ffc")
+	)
+	(label "NEGB"
+		(at 124.92 54 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "f2d5033f-2f09-467e-88f3-10c2e1fcb6dc")
+	)
+	(label "GND"
+		(at 55.08 54 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "f6326d0d-ea01-45a6-a7eb-c6236cb3106a")
+	)
+	(label "FIL_RAW"
+		(at 44.92 78 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "fabc288e-167c-40bf-af28-bc510a313c3d")
+	)
+	(label "NEGB2"
+		(at 135.08 102 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "fcacca11-3fca-42b2-bb01-897d33cd4a6a")
+	)
+	(label "BPLUS_IN"
+		(at 377.46 146 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "fcdfc320-d3fc-44b8-beb3-4b232f59647d")
+	)
+	(symbol
+		(lib_id "TPS:CP")
+		(at 50 90 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0bee5e90-1cf6-4b5d-b268-6d237acb657a")
+		(property "Reference" "C12"
+			(at 50 86.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 50 93.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50 90 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50 90 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50 90 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e20deeb3-2a3a-4f33-bd86-669e203a3f35")
+		)
+		(pin "2"
+			(uuid "648b1bad-e596-420d-8f19-7d81217d8ca6")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:D")
+		(at 210 114 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0d41bd3a-c497-4f0f-a04c-0b3cde7b996c")
+		(property "Reference" "D7"
+			(at 210 110.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 210 117.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210 114 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210 114 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 210 114 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "446e06a0-d7a6-4a71-9341-a72ca17caf30")
+		)
+		(pin "2"
+			(uuid "920afbef-bf79-478e-843a-2b4fdc8478fe")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:D")
+		(at 130 102 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1179e723-a49c-48bc-945d-56054d332dfd")
+		(property "Reference" "D3"
+			(at 130 98.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 130 105.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130 102 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130 102 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130 102 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "649bc515-7876-49ee-96d5-eecd2d1c687e")
+		)
+		(pin "2"
+			(uuid "6abb60a8-4e2f-4ed4-b6bd-8df30bc5716c")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 137 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "117a8fc0-9f68-4389-8d5c-8db01993eef3")
+		(property "Reference" "J11"
+			(at 380 133.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Positive B+ supply"
+			(at 380 140.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 137 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 137 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 137 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5b9fa0c2-4efa-4b63-b35f-5d09b486410b")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:CP")
+		(at 210 126 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "30a1aedf-8851-4cfc-9164-d93dfaa4b92a")
+		(property "Reference" "C4"
+			(at 210 122.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 210 129.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210 126 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210 126 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 210 126 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94c69e69-054d-4d02-b81b-0264277caebf")
+		)
+		(pin "2"
+			(uuid "4c930c24-b2d8-4431-9fdf-eed0b885f449")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 119 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "31350338-a8ed-47f8-b206-ce1d9fd7f189")
+		(property "Reference" "J9"
+			(at 380 115.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "T1-RED-2"
+			(at 380 122.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 119 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 119 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 119 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1ee8042f-395c-44e5-a8c5-fe16ce50c4ba")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "419fecbd-744c-455d-a3da-b282f7005793")
+		(property "Reference" "J5"
+			(at 380 52.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "T1-GRN-2"
+			(at 380 59.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cdfba288-e7f7-4499-bec0-0649e7c4e9ce")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 173 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "43c3aeb7-b16e-4635-b6a9-c52c8bb27099")
+		(property "Reference" "J15"
+			(at 380 169.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "T1-YEL-2"
+			(at 380 176.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 173 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 173 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 173 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a8a7c0f-d32b-41f9-8e40-b3c53bf0813d")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:R")
+		(at 130 54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4f52c5b2-14f3-4b03-93e0-8d0fe1805867")
+		(property "Reference" "R6"
+			(at 130 50.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 130 57.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130 54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130 54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130 54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9331a5f1-b7ec-4ece-8185-644777bea17f")
+		)
+		(pin "2"
+			(uuid "98b3d53b-6827-4c4a-9462-80cf0c6fb99e")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:R")
+		(at 50 54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "56cfe63a-a838-4aec-a18c-3dd58e33ede6")
+		(property "Reference" "R1"
+			(at 50 50.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 50 57.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50 54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50 54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50 54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef7ff24c-a0c0-442e-9d82-10c5af005b3f")
+		)
+		(pin "2"
+			(uuid "02518855-0a20-485c-b3fe-9f150bec5d73")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 29 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "58423f99-efe1-47c6-8781-7ad638029cd4")
+		(property "Reference" "J2"
+			(at 380 25.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "6.3V A"
+			(at 380 32.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3922796-9479-4a35-87e8-c997e9fb1c0d")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 146 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5b9cba57-c593-48a6-8881-b88c7790bd6a")
+		(property "Reference" "J12"
+			(at 380 142.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CHOKE-2"
+			(at 380 149.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a339ffb4-0b34-4e61-ae59-1a5ca22807e3")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:R")
+		(at 50 42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5d11ab61-dd23-4be4-9f5d-2a5d57889177")
+		(property "Reference" "R2"
+			(at 50 38.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R (2.5V) / 300R (5V)"
+			(at 50 45.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50 42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50 42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50 42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5388a458-af5f-4e55-ade8-dea66fed5d5a")
+		)
+		(pin "2"
+			(uuid "7ec9483f-f402-4d33-b8e1-f515fe7c0183")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 128 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6049e002-a7c2-4dad-bd43-57e3a2650db2")
+		(property "Reference" "J10"
+			(at 380 124.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "T1-RED-1"
+			(at 380 131.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 128 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 128 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 128 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6985efb8-e9b1-403a-bf1a-e356d57a01c4")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 155 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6739e35d-c497-497e-b015-d5bd89328073")
+		(property "Reference" "J13"
+			(at 380 151.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CHOKE-1"
+			(at 380 158.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 155 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 155 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 155 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0859526-30c0-440c-9be4-71ce695b046e")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:CP")
+		(at 210 90 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6c619939-1306-43af-a0ad-44450fed5e5b")
+		(property "Reference" "C5"
+			(at 210 86.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 210 93.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210 90 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210 90 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 210 90 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75798a8f-ecc0-4ef5-8447-da4302181928")
+		)
+		(pin "2"
+			(uuid "89354945-c180-454c-93b6-144e596ad811")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6ef1fe83-1a08-4515-9c34-2136b5bd8234")
+		(property "Reference" "PAD3"
+			(at 380 88.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PAD3"
+			(at 380 95.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c8fae077-5d04-4f1d-9c4b-a280c8120d66")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "PAD3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:CP")
+		(at 50 78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6f2c3a8f-6460-4b35-a346-e0abc1221c11")
+		(property "Reference" "C13"
+			(at 50 74.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 50 81.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50 78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50 78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50 78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "500260f1-244e-4e22-95e7-cfccab771e5e")
+		)
+		(pin "2"
+			(uuid "df4ea4f2-7d9f-49ac-b32d-631ab0d5baf9")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6fb8653d-65b2-4d2f-8e69-22c8a2c3b765")
+		(property "Reference" "J4"
+			(at 380 43.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "T1-GRN-1"
+			(at 380 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "28f844ca-cee3-4655-923e-d8b566137dd9")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "70912329-a9fe-4b11-8a38-a05e97ba12ff")
+		(property "Reference" "PAD1"
+			(at 380 70.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PAD1"
+			(at 380 77.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "167081cd-03c1-40e5-9f2f-e66a9b7f7051")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "PAD1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 191 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "70c25536-cbc0-408b-905a-dd63fcf00f11")
+		(property "Reference" "J17"
+			(at 380 187.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "T1-RED_YEL-1"
+			(at 380 194.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 191 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 191 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 191 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc3903aa-c916-4f8b-a35a-279dadd8dc14")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 110 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "71ebea38-f49e-4af4-8ac9-dbc8b31968b0")
+		(property "Reference" "J8"
+			(at 380 106.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "T1-RED-3"
+			(at 380 113.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 110 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 110 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 110 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6051a29d-7582-4354-a336-5f95af264e32")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:R")
+		(at 210 78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7661a84d-658b-490a-8fe1-808f6953e31f")
+		(property "Reference" "R30"
+			(at 210 74.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 210 81.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210 78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210 78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 210 78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "86b8876a-fbfe-4b14-92e6-6bb9a4fe43c8")
+		)
+		(pin "2"
+			(uuid "e29de87e-b6ff-4ab2-88d6-b08d6a9b4b7b")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:CP")
+		(at 50 114 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "82dd44a2-fb12-4a5e-814e-fa29a02266e4")
+		(property "Reference" "C2"
+			(at 50 110.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 50 117.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50 114 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50 114 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50 114 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "365f73a8-f5c7-4a34-87ad-f0853911cf60")
+		)
+		(pin "2"
+			(uuid "e33b4a18-0e88-426e-8989-8b221ca183c6")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:R")
+		(at 50 66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "84f1702d-d651-4936-b888-46bd3553d153")
+		(property "Reference" "R3"
+			(at 50 62.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 50 69.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50 66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50 66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50 66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e087ae2c-2f78-4735-9cf1-d6ad8d7a22ed")
+		)
+		(pin "2"
+			(uuid "324c466f-9fc4-4e9d-990e-82887c4a74f8")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:CP")
+		(at 50 102 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "86cc5866-7a85-4787-88a0-4919af23b0bf")
+		(property "Reference" "C1"
+			(at 50 98.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 50 105.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50 102 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50 102 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50 102 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "085e70a3-3d2f-4abb-a901-df1976903c87")
+		)
+		(pin "2"
+			(uuid "5a84d9a5-37fa-4f98-af05-8b85f23c549b")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:IC")
+		(at 290 80 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "870b217f-0810-44e6-9df6-dc755f776dd7")
+		(property "Reference" "IC3"
+			(at 290 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Adj. regulator (see note)"
+			(at 290 83.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 290 80 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 290 80 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 290 80 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "03afaa14-0c69-447b-8ed7-4e9f950ad6a1")
+		)
+		(pin "5"
+			(uuid "e75260f5-7e3a-41ea-8dcb-f3a9a71009c1")
+		)
+		(pin "2"
+			(uuid "07e3e649-ae99-4425-a9fc-80ce1337d785")
+		)
+		(pin "1"
+			(uuid "e255dcf3-12c1-4f78-810c-8c5d08ab56b1")
+		)
+		(pin "3"
+			(uuid "df4c5477-7695-423b-bc28-8da463ef6f32")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "IC3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:CP")
+		(at 130 90 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8a566195-d3a7-4a7d-9437-73edddd31f2e")
+		(property "Reference" "C6"
+			(at 130 86.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 130 93.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130 90 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130 90 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130 90 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d29da3d4-c678-4643-ab1f-e6bb944407c6")
+		)
+		(pin "2"
+			(uuid "ef4f8a66-0098-42b5-8ec8-909531b90ba7")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 101 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "989d31a7-416c-4ba5-a3c5-2337119dca64")
+		(property "Reference" "J7"
+			(at 380 97.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Negative B- Supply"
+			(at 380 104.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 101 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 101 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 101 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "023c2128-8f93-42ac-ac58-6cc8350c300f")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 164 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a0c60dd0-8816-4e90-9635-647a37c4a88c")
+		(property "Reference" "J14"
+			(at 380 160.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "T1-YEL-1"
+			(at 380 167.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 164 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 164 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 164 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6bcb373b-78bc-4df1-985c-c7027579d773")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:R")
+		(at 210 30 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a13b154b-9754-4578-b2c7-bfe9397145f8")
+		(property "Reference" "R36"
+			(at 210 26.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 210 33.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210 30 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210 30 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 210 30 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d194a0be-66c2-4398-a0c3-09a78bc9474b")
+		)
+		(pin "2"
+			(uuid "218ffd15-bcf1-4bb2-936e-7d5043d40f25")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:R")
+		(at 130 78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a1c8f339-503d-448a-a7e7-94a78173f455")
+		(property "Reference" "R5"
+			(at 130 74.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 130 81.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130 78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130 78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130 78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ffda727-f187-4af3-82b7-8cf0d6a1fcbe")
+		)
+		(pin "2"
+			(uuid "80878638-e20b-4425-9e1d-8f31b4527979")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:R")
+		(at 210 102 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a1d308b2-b364-472d-ae4a-308440e666f9")
+		(property "Reference" "R4"
+			(at 210 98.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 210 105.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210 102 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210 102 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 210 102 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94ba4b1c-45d5-4c81-bacc-41467e7a630e")
+		)
+		(pin "2"
+			(uuid "8f6c9b7c-d9cc-4420-9719-9f3625c76b0c")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:D")
+		(at 130 42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a389ed82-26b6-4cd7-ae3a-9b64f19544ab")
+		(property "Reference" "D4"
+			(at 130 38.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 130 45.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130 42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130 42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130 42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6abebf1f-2f62-4996-8fb1-4f2b66906ef1")
+		)
+		(pin "2"
+			(uuid "5c82f5df-f011-459b-a7cd-18fdf7604968")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 20 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a93ba97a-8736-4f75-8a4f-df3fad338d2b")
+		(property "Reference" "J1"
+			(at 380 16.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Filament Supply"
+			(at 380 23.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 20 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 20 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 20 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51e8b60f-6db4-4e15-b903-e0301b438014")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ad9c8544-98c7-472d-8a12-4558bc4751fc")
+		(property "Reference" "J3"
+			(at 380 34.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "6.3V B"
+			(at 380 41.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9924ceb0-b050-4b60-be46-2dab6de776b7")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TUBE")
+		(at 290 130 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b0319fd7-5d76-4772-97f7-d8156b52f8e1")
+		(property "Reference" "V5"
+			(at 290 126.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "V5 (rectifier)"
+			(at 290 133.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 290 130 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 290 130 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 290 130 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "784f759e-33a4-4ab0-8881-44ef1645c92e")
+		)
+		(pin "2"
+			(uuid "5d606593-b65a-4744-850f-d0c3ed96ab67")
+		)
+		(pin "6"
+			(uuid "3b7d3c58-22a2-4029-80ea-e809376f83c9")
+		)
+		(pin "8"
+			(uuid "48b40310-c3eb-43ed-b508-050865a03131")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "V5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:D")
+		(at 210 42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b4eace80-d31c-4664-9349-51c48bf894ee")
+		(property "Reference" "D6"
+			(at 210 38.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 210 45.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210 42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210 42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 210 42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e466e575-5d8e-42ca-a873-8b55fffb86a2")
+		)
+		(pin "2"
+			(uuid "db3c2278-ebff-424b-b08c-bf276bb0503e")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:D")
+		(at 130 30 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b570a29a-b77c-4d22-9bbf-a0d214eab78d")
+		(property "Reference" "D5"
+			(at 130 26.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 130 33.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130 30 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130 30 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130 30 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b50056b3-cc01-402d-b34e-0a57e377ed72")
+		)
+		(pin "2"
+			(uuid "01c54ad2-0ada-4ef6-ad10-b181189d7803")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:D_DUAL")
+		(at 290 40 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ba40bdd1-1a01-4ce5-bc11-9932e2a87fa5")
+		(property "Reference" "D1"
+			(at 290 36.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 290 43.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 290 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 290 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 290 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06230219-d898-4306-b5ea-3ee55fb1c9b0")
+		)
+		(pin "2"
+			(uuid "4cd95351-caae-4a8a-8df1-5b6e907b2687")
+		)
+		(pin "3"
+			(uuid "5df68579-1099-495a-a349-440ebd5f998f")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:CP")
+		(at 130 66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bafa9059-2082-44ce-ab87-7734bc44c059")
+		(property "Reference" "C7"
+			(at 130 62.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 130 69.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130 66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130 66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130 66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6261f487-b9aa-48d4-a42c-e66fd8350e0f")
+		)
+		(pin "2"
+			(uuid "b435b666-f821-4dbd-8a62-ebcb59e136b5")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:D")
+		(at 130 114 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c59018e9-b6e4-4de1-9971-8020ed82bec3")
+		(property "Reference" "D2"
+			(at 130 110.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 130 117.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130 114 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130 114 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 130 114 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77eed2e8-658c-47e7-a1ed-37aaf819ef51")
+		)
+		(pin "2"
+			(uuid "b4424b4a-a688-404d-b383-6031926c68c2")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ca6b6ebd-664c-4e42-9bff-0406cbb274a2")
+		(property "Reference" "PAD4"
+			(at 380 79.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PAD4"
+			(at 380 86.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2eea189e-437b-4c2c-aca9-9348c871cf91")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "PAD4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:C")
+		(at 210 54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d16bdc05-5d4e-4dd8-99ad-90ad4e8cc1e2")
+		(property "Reference" "C14"
+			(at 210 50.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 210 57.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210 54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210 54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 210 54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "250ff851-79f6-4f82-b5a7-07dc8e6acb8f")
+		)
+		(pin "2"
+			(uuid "361f1c91-5508-4906-b7c5-59e500cdcdb1")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 200 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "da53e9e4-f478-46e6-808d-6f3cb48e1872")
+		(property "Reference" "J18"
+			(at 380 196.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Star Ground Point"
+			(at 380 203.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 200 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 200 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 200 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d10869af-6208-4b18-a796-0121484a83d0")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e942e6e2-d7b5-4afd-a55b-16012a73bd4d")
+		(property "Reference" "J6"
+			(at 380 61.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "T1-GRN-3"
+			(at 380 68.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6010766-e3ea-4614-9b4c-2cd82595dd57")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:TERM")
+		(at 380 182 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ef9d9b0e-627e-4ca4-b461-0e1a3f4c874e")
+		(property "Reference" "J16"
+			(at 380 178.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "T1-RED_YEL-2"
+			(at 380 185.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 380 182 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 380 182 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 380 182 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e86eaa95-591d-48cb-969f-4c3e61774765")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:CP")
+		(at 50 30 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f79f889b-2bcc-44a3-b411-1f97a47e72aa")
+		(property "Reference" "C3"
+			(at 50 26.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 50 33.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50 30 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50 30 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50 30 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "24dd6442-6857-4d1c-9f31-0b0480a78f36")
+		)
+		(pin "2"
+			(uuid "57e14901-29c2-43ff-a0eb-dd9f85e787ae")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TPS:C")
+		(at 210 66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f832d77e-eee4-4be4-9659-72853a9bea81")
+		(property "Reference" "C15"
+			(at 210 62.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TBD"
+			(at 210 69.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 210 66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 210 66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 210 66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0abcb92d-1c0c-4f95-8dda-b44de2b4312b")
+		)
+		(pin "2"
+			(uuid "f0a91c52-b94a-4ab2-96a6-1c997e96db52")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/8fcdb6a0-1ffa-4473-a1d4-bc5d8588397a"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
