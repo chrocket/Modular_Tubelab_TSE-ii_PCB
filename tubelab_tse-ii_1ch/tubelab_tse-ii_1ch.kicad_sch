@@ -5697,7 +5697,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Dinkle:TerminalBlock_Dinkle_DT-55-B01X-06_P10.00mm"
+		(property "Footprint" ""
 			(at 337.82 115.57 0)
 			(effects
 				(font
@@ -5706,7 +5706,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.dinkle.com/en/terminal/DT-55-B01W-XX"
+		(property "Datasheet" "1546833"
 			(at 337.82 115.57 0)
 			(effects
 				(font
@@ -5715,7 +5715,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Barrier Terminal Block, 10mm pitch, 6-pos, 1-4ow"
+		(property "Description" "Barrier Terminal Block, 9.53  pitch, 6-pos, 1-4ow"
 			(at 337.82 115.57 0)
 			(effects
 				(font
@@ -5724,7 +5724,7 @@
 				(hide yes)
 			)
 		)
-		(property "Other" "Dinkle DT-55-B01W-XX or partsconnexion CONNEX-80629"
+		(property "Mouser" "571-1546833-6"
 			(at 337.82 115.57 0)
 			(effects
 				(font

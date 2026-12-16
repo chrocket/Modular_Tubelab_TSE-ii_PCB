@@ -18,7 +18,7 @@ Splits TSE-ii board into single channel pcb's and a ps pcb. This allows the opti
 
 \- CH-1  Splitting board into 3 elements, two identical channel boards and a PS board. The tube positions are kept at the same locations. The PS board is slightly enlarged to allow for terminals.
 
-\- CH-2 Adding a 6-position, 1-row barrier terminal block for the PS connections (such as Molex 38721-3506). Debating between 9.53 and 10 mm pitch (latter partsconnextion CONNEX-80629). This can be jumpered to the PS board.
+\- CH-2 Adding a 6-position, 1-row barrier terminal block for the PS connections with 9.53mm/.375 mm pitch (such as Molex 38721-3506 or eaton A201306, TE 9-1437652-6/1546833-6).  This can be jumpered to the PS board.
 
 \### Channel Board
 
@@ -34,9 +34,25 @@ Splits TSE-ii board into single channel pcb's and a ps pcb. This allows the opti
 
 \### PS board
 
-\- CH-6 Using a varialbe resistor for R2
+\- CH-6 Using a variable resistor for R2
 
 \- CH-7 Using 7A regulator
 
 \- CH-8 Jumper scheme for 2.5/5 v selection
+
+
+
+\## TODO
+
+* Create footprint for 2A3/300B
+* Split term block into 3 2-pos blocks, add footprint
+* Add footprints for keystone terminal
+
+
+
+
+
+\## Other options
+
+10-mm pitch terminal blocks - partsconnextion CONNEX-80629 or Dinkle DT-55-B01W-XX 
 
