@@ -36,9 +36,11 @@ Splits TSE-ii board into single channel pcb's and a ps pcb. This allows the opti
 
 \- CH-6 Using a variable resistor for R2
 
-\- CH-7 Using 7A regulator
+\- CH-7 Using 7A regulator, MIC29752WWT
 
 \- CH-8 Jumper scheme for 2.5/5 v selection
+
+* CH-9 Adding a resistor via termainals to be able to adjust rectifier 5V
 
 
 
@@ -54,5 +56,5 @@ Splits TSE-ii board into single channel pcb's and a ps pcb. This allows the opti
 
 \## Other options
 
-10-mm pitch terminal blocks - partsconnextion CONNEX-80629 or Dinkle DT-55-B01W-XX 
+10-mm pitch terminal blocks - partsconnextion CONNEX-80629 or Dinkle DT-55-B01W-XX
 
