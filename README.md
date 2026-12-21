@@ -18,7 +18,7 @@ Splits TSE-ii board into single channel pcb's and a ps pcb. This allows the opti
 
 \- CH-1  Splitting board into 3 elements, two identical channel boards and a PS board. The tube positions are kept at the same locations. The PS board is slightly enlarged to allow for terminals.
 
-\- CH-2 Adding a 6-position, 1-row barrier terminal block for the PS connections with 9.53mm/.375 mm pitch (such as Molex 38721-3506 or eaton A201306, TE 9-1437652-6/1546833-6).  This can be jumpered to the PS board.
+\- CH-2 Adding a 8-position, 1-row barrier terminal block for the PS connections with 9.53mm/.375 mm pitch (such as Eaton A201308 or TE 1546833-8).  This can be jumpered to the PS board.
 
 \### Channel Board
 
