@@ -1,0 +1,23 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model 1546833-2
+#/838089/220791/2.50/2/2/Connector
+DEF 1546833-2 J 0 30 Y Y 1 F N
+F0 "J" 650 300 50 H V L CNN
+F1 "1546833-2" 650 200 50 H V L CNN
+F2 "15468332" 650 100 50 H I L CNN
+F3 "" 650 0 50 H I L CNN
+F4 "Body Features: Product Orientation Vertical | Barrier Strip Style Tri-Barrier | Primary Product Color Black | Configuration Features: Number of Levels 1 | Number of Positions 2 | Number of Rows 1 | Contact Features: PCB Contact Termination Area Plating Material Tin | Contact Base Material Copper Alloy | Contact Current Rating (Max) 15 AMP | Dimensions: Product Length .75 INCH | Product Length 19.05 MM | Wire Size .3  2 MMSQ | Wire Size 22  14 AWG | Electrical Characteristics: Operating Voltage 300 V |" 650 -100 50 H I L CNN "Description"
+F5 "17.653" 650 -200 50 H I L CNN "Height"
+F6 "571-1546833-2" 650 -300 50 H I L CNN "Mouser Part Number"
+F7 "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/1546833-2?qs=kSbAZawwBnzlcO9Db9CPjg%3D%3D" 650 -400 50 H I L CNN "Mouser Price/Stock"
+F8 "TE Connectivity" 650 -500 50 H I L CNN "Manufacturer_Name"
+F9 "1546833-2" 650 -600 50 H I L CNN "Manufacturer_Part_Number"
+DRAW
+X 1 1 0 0 200 R 50 50 0 0 P
+X 2 2 0 -100 200 R 50 50 0 0 P
+P 5 0 1 6 200 100 600 100 600 -200 200 -200 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library

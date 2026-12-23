@@ -1,0 +1,235 @@
+(footprint "OMNIUNI3450"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "OMNI-UNI-34-50-4")
+	(tags "Hardware")
+	(property "Reference" "H**"
+		(at 22.97 12.05 0)
+		(layer "F.SilkS")
+		(uuid "0d816951-46b3-4d42-83b1-961a5849359f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "OMNIUNI3450"
+		(at 22.97 12.05 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "edda831d-fe2f-4883-94f0-b8bdf4bb199b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1c149000-b558-42b0-b04d-e8b599a234d9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b30b3e6b-df62-459c-abbe-66b8cb4d932a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -2.03 -4.95)
+		(end 47.97 -4.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "643e8268-9569-41ca-8969-ba1bba947451")
+	)
+	(fp_line
+		(start -2.03 -2.15)
+		(end -2.03 -4.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "20483c27-d876-4154-85d1-e6e9e347d0c8")
+	)
+	(fp_line
+		(start -2.03 2.05)
+		(end -2.03 29.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2de536ad-33a5-43f6-a36c-bae3a51b7db8")
+	)
+	(fp_line
+		(start -2.03 29.05)
+		(end 47.97 29.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c0346595-bc98-4f7c-b589-8504ecf44ce7")
+	)
+	(fp_line
+		(start 47.97 -4.95)
+		(end 47.97 -2.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f1955126-1c63-4665-8fe6-e576311c5c5a")
+	)
+	(fp_line
+		(start 47.97 29.05)
+		(end 47.97 1.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9bb4cc59-1c16-41ba-b189-7e2e2701604b")
+	)
+	(fp_line
+		(start -3.03 -5.95)
+		(end 48.97 -5.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "87942738-5965-4471-9ecd-b17f21b52c7c")
+	)
+	(fp_line
+		(start -3.03 30.05)
+		(end -3.03 -5.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "62607a4f-8a00-4817-93f1-352c33ff975a")
+	)
+	(fp_line
+		(start 48.97 -5.95)
+		(end 48.97 30.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "31c9b614-5597-4b0c-bf55-ce0a90f6b814")
+	)
+	(fp_line
+		(start 48.97 30.05)
+		(end -3.03 30.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ee3865b8-69f0-40a0-9cc0-38514804de99")
+	)
+	(fp_line
+		(start -2.03 -4.95)
+		(end 47.97 -4.95)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0975834f-30cd-4b54-a3ff-abf045fb41b5")
+	)
+	(fp_line
+		(start -2.03 29.05)
+		(end -2.03 -4.95)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "065a7b1c-8bc2-45a2-92d6-768e32b23831")
+	)
+	(fp_line
+		(start 47.97 -4.95)
+		(end 47.97 29.05)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c7ded280-cb09-43da-bba3-3a8d94852df7")
+	)
+	(fp_line
+		(start 47.97 29.05)
+		(end -2.03 29.05)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2f220a94-7be7-4ca1-90ee-b2828c51253d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 22.97 12.05 0)
+		(layer "F.Fab")
+		(uuid "b5df372c-9180-462f-ab82-6c3b3769cdd6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 4.005 4.005)
+		(drill 2.67)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "450fd42f-d850-4d59-b83b-430169b66e27")
+	)
+	(pad "2" thru_hole circle
+		(at 45.94 0)
+		(size 4.005 4.005)
+		(drill 2.67)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f4058ae0-3386-4c1f-b915-fee9149fdb5e")
+	)
+	(embedded_fonts no)
+	(model "OMNI-UNI-34-50.stp"
+		(offset
+			(xyz 22.96999897 5.050000115 3.299999903)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 90)
+		)
+	)
+)

@@ -12,7 +12,7 @@ Splits TSE-ii board into single channel pcb's and a ps pcb. This allows the opti
 
 
 
-\## Changes
+\## Change from original TSE-ii
 
 \### Overall
 
@@ -46,7 +46,6 @@ Splits TSE-ii board into single channel pcb's and a ps pcb. This allows the opti
 
 \## TODO
 
-* Create footprint for 2A3/300B
 * Split term block into 3 2-pos blocks, add footprint
 * Add footprints for keystone terminal
 
@@ -57,4 +56,12 @@ Splits TSE-ii board into single channel pcb's and a ps pcb. This allows the opti
 \## Other options
 
 10-mm pitch terminal blocks - partsconnextion CONNEX-80629 or Dinkle DT-55-B01W-XX
+
+
+
+\## Changelog
+
+2026/10/23 - Removed B- inrush (not needed);  Added fuse clips for OPT
+
+
 

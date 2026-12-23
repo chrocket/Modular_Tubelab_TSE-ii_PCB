@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP 1546833-2
+D Body Features: Product Orientation Vertical | Barrier Strip Style Tri-Barrier | Primary Product Color Black | Configuration Features: Number of Levels 1 | Number of Positions 2 | Number of Rows 1 | Contact Features: PCB Contact Termination Area Plating Material Tin | Contact Base Material Copper Alloy | Contact Current Rating (Max) 15 AMP | Dimensions: Product Length .75 INCH | Product Length 19.05 MM | Wire Size .3  2 MMSQ | Wire Size 22  14 AWG | Electrical Characteristics: Operating Voltage 300 V |
+K
+F 
+$ENDCMP
+#
+#End Doc Library
