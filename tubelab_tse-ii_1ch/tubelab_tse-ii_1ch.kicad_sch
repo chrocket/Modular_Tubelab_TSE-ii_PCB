@@ -1080,8 +1080,8 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "IC"
-				(at -12.7 10.16 0)
+			(property "Reference" "IC1"
+				(at -12.7 7.62 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1089,7 +1089,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "IC_DSG"
+			(property "Value" "IXCP10M45S CCS IC"
 				(at 0 -10.16 0)
 				(effects
 					(font
@@ -1097,7 +1097,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_TO_SOT_THT:TO-247-3_Vertical"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1112,7 +1112,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
@@ -1121,7 +1120,14 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
+				)
+			)
+			(property "Mouser" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
 				)
 			)
 			(symbol "IC_DSG_0_1"
@@ -1148,7 +1154,7 @@
 							)
 						)
 					)
-					(number "S"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1166,7 +1172,7 @@
 							)
 						)
 					)
-					(number "D"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1184,7 +1190,7 @@
 							)
 						)
 					)
-					(number "G"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2022,8 +2028,8 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "V"
-				(at 12.7 0 0)
+			(property "Reference" "V3"
+				(at 12.7 5.08 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2031,8 +2037,8 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Triode_PS"
-				(at 12.7 -2.54 0)
+			(property "Value" "45/2A3/300B"
+				(at 12.7 2.54 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2040,7 +2046,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Valve:Valve_ECC-83-2"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2055,7 +2061,6 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" ""
@@ -2064,7 +2069,14 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
+				)
+			)
+			(property "Mouser" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
 				)
 			)
 			(symbol "Triode_PS_0_1"
@@ -2115,7 +2127,7 @@
 							)
 						)
 					)
-					(number "PS3"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2133,7 +2145,7 @@
 							)
 						)
 					)
-					(number "PS1"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2151,7 +2163,7 @@
 							)
 						)
 					)
-					(number "PS2"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2169,7 +2181,7 @@
 							)
 						)
 					)
-					(number "PS4"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6111,7 +6123,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Triode"
+		(property "Value" "5842"
 			(at 121.92 116.84 0)
 			(effects
 				(font
@@ -6120,7 +6132,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TSE:UX4"
+		(property "Footprint" "Valve:Valve_ECC-83-2"
 			(at 109.22 119.38 0)
 			(effects
 				(font
@@ -6186,7 +6198,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a0000000-0000-0000-0000-000000000602")
-		(property "Reference" "V3"
+		(property "Reference" "V2"
 			(at 238.76 106.68 0)
 			(effects
 				(font
@@ -6195,7 +6207,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5842"
+		(property "Value" "45/2A3/300B"
 			(at 238.76 109.22 0)
 			(effects
 				(font
@@ -6204,7 +6216,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Valve:Valve_ECC-83-2"
+		(property "Footprint" "TSE:UX4"
 			(at 226.06 111.76 0)
 			(effects
 				(font
@@ -6237,22 +6249,22 @@
 				)
 			)
 		)
-		(pin "PS1"
+		(pin "3"
 			(uuid "58020bd3-dcee-497b-bebf-fa97080a6a2d")
 		)
-		(pin "PS2"
+		(pin "3"
 			(uuid "79130398-5435-450e-a074-f6be5e008ce6")
 		)
-		(pin "PS3"
+		(pin "2"
 			(uuid "54c5cb53-ff59-4418-80a2-fc9c1435c62f")
 		)
-		(pin "PS4"
+		(pin "1"
 			(uuid "1fc0976e-6754-47f7-8e65-6eb7eb0be0c5")
 		)
 		(instances
 			(project "tubelab_tse-ii_1ch"
 				(path "/a0000000-0000-0000-0000-000000000000"
-					(reference "V3")
+					(reference "V2")
 					(unit 1)
 				)
 			)
@@ -6395,13 +6407,13 @@
 				)
 			)
 		)
-		(pin "G"
+		(pin "1"
 			(uuid "9378cc01-89a7-4404-bbad-c2133a474e3a")
 		)
-		(pin "D"
+		(pin "2"
 			(uuid "349bbde9-6bd0-4a95-8555-5a34d572b48c")
 		)
-		(pin "S"
+		(pin "3"
 			(uuid "530d7bfb-1771-4d8b-b81a-b2d7ceb6436e")
 		)
 		(instances
