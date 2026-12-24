@@ -40,7 +40,8 @@ Splits TSE-ii board into single channel pcb's and a ps pcb. This allows the opti
 
 - CH-8 Jumper scheme for 2.5/5 v selection
 
-* CH-9 Adding a resistor via termainals to be able to adjust rectifier 5V
+- CH-9 Adding a resistor via termainals to be able to adjust rectifier 5V
+- CH-10Removing R4
 
 
 
