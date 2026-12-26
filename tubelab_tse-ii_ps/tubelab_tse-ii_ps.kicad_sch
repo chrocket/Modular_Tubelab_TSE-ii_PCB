@@ -1920,6 +1920,130 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "R_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_2_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_2_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "TSE_sym_Library:TB007-508-16BE"
 			(pin_names
 				(offset 1.016)
@@ -3169,6 +3293,16 @@
 	)
 	(wire
 		(pts
+			(xy 252.73 190.5) (xy 224.79 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e260492-5984-4d25-91d9-95d1df3190a0")
+	)
+	(wire
+		(pts
 			(xy 252.73 213.36) (xy 252.73 229.87)
 		)
 		(stroke
@@ -3326,6 +3460,16 @@
 			(type default)
 		)
 		(uuid "853a0887-96dd-4f53-9b63-a5770ce2ff04")
+	)
+	(wire
+		(pts
+			(xy 224.79 190.5) (xy 224.79 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8704a0c1-4d06-4883-bfac-00ab4d757fe3")
 	)
 	(wire
 		(pts
@@ -3997,6 +4141,28 @@
 			)
 		)
 	)
+	(global_label "T1-RED-3"
+		(shape input)
+		(at 217.17 189.23 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "23026a0a-f35d-4203-b08c-74e2041880ef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 203.9644 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "T1-GRN-4"
 		(shape input)
 		(at 252.73 182.88 180)
@@ -4230,28 +4396,6 @@
 		(uuid "ddbce72b-cc00-4b50-9ad4-d5fb87474445")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 39.0458 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "T1-RED-3"
-		(shape input)
-		(at 252.73 190.5 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f946b3a0-d0e8-49a8-a370-4c34c4b539a9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 239.5244 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7015,6 +7159,75 @@
 		)
 	)
 	(symbol
+		(lib_name "R_2")
+		(lib_id "Device:R")
+		(at 220.98 189.23 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a9f2b6f6-5150-45dd-83fa-9ad7017ea1a0")
+		(property "Reference" "R4"
+			(at 220.98 182.88 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CL-80"
+			(at 220.98 185.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0918_L18.0mm_D9.0mm_P22.86mm_Horizontal"
+			(at 220.98 191.008 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 220.98 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 220.98 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fd93bca3-69fb-4d25-9737-636dd44e6bc2")
+		)
+		(pin "2"
+			(uuid "81acf372-67a1-4640-a38c-3d9426cdbbf4")
+		)
+		(instances
+			(project ""
+				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 78.74 49.53 0)
 		(unit 1)
@@ -8365,7 +8578,7 @@
 			)
 		)
 		(property "Value" "10 K ohm 6.5 W resistor"
-			(at 149.86 109.28 0)
+			(at 151.892 109.728 0)
 			(effects
 				(font
 					(size 1 1)
