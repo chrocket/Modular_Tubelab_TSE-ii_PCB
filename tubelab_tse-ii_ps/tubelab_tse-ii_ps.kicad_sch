@@ -2452,158 +2452,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "TSM_sym_Library:1546833-2"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "J"
-				(at 16.51 7.62 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "1546833-2"
-				(at 16.51 5.08 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "15468332"
-				(at 16.51 -94.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 16.51 -194.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Description" "Body Features: Product Orientation Vertical | Barrier Strip Style Tri-Barrier | Primary Product Color Black | Configuration Features: Number of Levels 1 | Number of Positions 2 | Number of Rows 1 | Contact Features: PCB Contact Termination Area Plating Material Tin | Contact Base Material Copper Alloy | Contact Current Rating (Max) 15 AMP | Dimensions: Product Length .75 INCH | Product Length 19.05 MM | Wire Size .3  2 MMSQ | Wire Size 22  14 AWG | Electrical Characteristics: Operating Voltage 300 V |"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Height" "17.653"
-				(at 16.51 -394.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Mouser Part Number" "571-1546833-2"
-				(at 16.51 -494.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/1546833-2?qs=kSbAZawwBnzlcO9Db9CPjg%3D%3D"
-				(at 16.51 -594.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer_Name" "TE Connectivity"
-				(at 16.51 -694.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer_Part_Number" "1546833-2"
-				(at 16.51 -794.92 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-					(hide yes)
-				)
-			)
-			(symbol "1546833-2_1_1"
-				(rectangle
-					(start 5.08 2.54)
-					(end 15.24 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 5.08)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "TSM_sym_Library:8191-SEMS"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3252,10 +3100,46 @@
 		(uuid "f25f6c7a-f0b0-46c3-9ef7-3f2d59591f2b")
 	)
 	(junction
+		(at 80.01 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3abd3f3c-abc4-42f9-b7e1-995b5d347a6b")
+	)
+	(junction
+		(at 99.06 207.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3bb3916e-4901-4f3b-be2f-9444e26e27ab")
+	)
+	(junction
+		(at 78.74 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "75843366-8fe9-4834-9eb2-459fcfeb9bd7")
+	)
+	(junction
 		(at 78.74 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "75d5d0a3-d472-4000-993a-f8be5b2b6499")
+	)
+	(junction
+		(at 78.74 207.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d57e6c1-3cea-491f-9f3d-6ae77758085e")
+	)
+	(junction
+		(at 99.06 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "acd1faf5-f029-4939-bd6f-b3dd45854c15")
+	)
+	(junction
+		(at 78.74 191.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae3c4166-85d9-4bba-9a0f-b5af4a269751")
 	)
 	(junction
 		(at 99.06 143.51)
@@ -3264,16 +3148,52 @@
 		(uuid "b55cf90a-1fc0-4cb4-b160-3477251b497e")
 	)
 	(junction
+		(at 99.06 191.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b97952f4-ea5e-4b72-afa0-468dcb90154e")
+	)
+	(junction
 		(at 143.51 193.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b9a76512-8bf4-446a-8b80-d6f4a2ace09f")
 	)
 	(junction
+		(at 78.74 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb2b8fb7-122c-46b4-b8d5-f6074801d8f9")
+	)
+	(junction
+		(at 33.02 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2b038fb-1f01-43ab-a073-12c9676d7d43")
+	)
+	(junction
+		(at 53.34 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb5eda76-bbe2-4fcd-a5ad-88e9a8416388")
+	)
+	(junction
+		(at 99.06 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dcef1ff8-a772-4526-906d-0b7048a61bad")
+	)
+	(junction
 		(at 252.73 213.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f09abe48-e37c-49e6-9268-dc9d5c27c693")
+	)
+	(junction
+		(at 78.74 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f54802cc-9189-4b30-8e57-b1c31ef0c3b0")
 	)
 	(junction
 		(at 175.26 123.19)
@@ -3287,9 +3207,45 @@
 		(color 0 0 0 0)
 		(uuid "fa9193ca-8f99-4978-96a7-f7865628eab5")
 	)
+	(junction
+		(at 100.33 158.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe465275-f0dd-4e3d-92bb-e52656fbc4f2")
+	)
 	(no_connect
 		(at 68.58 46.99)
 		(uuid "01491670-e4e7-4d64-8723-e4011b3b1962")
+	)
+	(wire
+		(pts
+			(xy 99.06 185.42) (xy 99.06 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "066af663-0c64-4a50-91d1-360c8db0bcfe")
+	)
+	(wire
+		(pts
+			(xy 78.74 200.66) (xy 78.74 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "076a4c87-3e29-4df6-86d2-2f9c200bdf79")
+	)
+	(wire
+		(pts
+			(xy 99.06 207.01) (xy 99.06 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bfdc89b-e5ad-45f9-a878-86354a17a4d9")
 	)
 	(wire
 		(pts
@@ -3313,6 +3269,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 152.4) (xy 100.33 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11922d1a-98b6-44e7-9b10-49119b5a1ed1")
+	)
+	(wire
+		(pts
 			(xy 50.8 137.16) (xy 78.74 137.16)
 		)
 		(stroke
@@ -3323,6 +3289,26 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 151.13) (xy 33.02 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c0e459d-a2f7-469c-a97b-88ba308f0c85")
+	)
+	(wire
+		(pts
+			(xy 33.02 144.78) (xy 53.34 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "239e4ca8-59b0-4d7a-8474-1920eedcea82")
+	)
+	(wire
+		(pts
 			(xy 233.68 185.42) (xy 252.73 185.42)
 		)
 		(stroke
@@ -3330,6 +3316,46 @@
 			(type default)
 		)
 		(uuid "24e3bcca-2c50-4419-b388-2b1168a55059")
+	)
+	(wire
+		(pts
+			(xy 53.34 144.78) (xy 53.34 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27476baa-3573-45ea-ba1f-a666cd866b85")
+	)
+	(wire
+		(pts
+			(xy 78.74 120.65) (xy 78.74 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a324640-03c7-4d66-8e64-eeea7e2e4a18")
+	)
+	(wire
+		(pts
+			(xy 78.74 123.19) (xy 78.74 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ab1a87f-5154-48ed-99ec-05a1b4cb0f7b")
+	)
+	(wire
+		(pts
+			(xy 80.01 152.4) (xy 100.33 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30258208-42eb-45d9-a14c-24429d899db7")
 	)
 	(wire
 		(pts
@@ -3363,6 +3389,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 207.01) (xy 78.74 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a1c1d56-3955-4900-962f-14c762ede128")
+	)
+	(wire
+		(pts
 			(xy 72.39 43.18) (xy 72.39 34.29)
 		)
 		(stroke
@@ -3370,6 +3406,16 @@
 			(type default)
 		)
 		(uuid "3a5cebef-685f-4846-bf60-219c36ed4e8d")
+	)
+	(wire
+		(pts
+			(xy 99.06 175.26) (xy 99.06 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a8cb0cf-4aa8-4af2-a509-b904904e829d")
 	)
 	(wire
 		(pts
@@ -3433,6 +3479,46 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 158.75) (xy 80.01 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eac5e46-85a2-46fc-991d-3c7140736c6b")
+	)
+	(wire
+		(pts
+			(xy 78.74 200.66) (xy 99.06 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60697f60-56b9-433c-87c8-adb8b78c0044")
+	)
+	(wire
+		(pts
+			(xy 99.06 168.91) (xy 99.06 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6350760e-bb02-4196-b57a-4f43458fc3fc")
+	)
+	(wire
+		(pts
+			(xy 78.74 127) (xy 78.74 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66778ab6-1da5-4dc3-a8f2-33812c1c756f")
+	)
+	(wire
+		(pts
 			(xy 143.51 193.04) (xy 143.51 198.12)
 		)
 		(stroke
@@ -3440,6 +3526,46 @@
 			(type default)
 		)
 		(uuid "66cbbc25-2698-4348-894d-78579e4da4c0")
+	)
+	(wire
+		(pts
+			(xy 78.74 185.42) (xy 78.74 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7566fb1f-6d00-4fcc-8c95-31644ea056b6")
+	)
+	(wire
+		(pts
+			(xy 99.06 191.77) (xy 99.06 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "779f10a7-78a9-440e-9ddc-cdcaae185a3c")
+	)
+	(wire
+		(pts
+			(xy 99.06 127) (xy 99.06 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fc9dd39-a15f-4c65-ac90-d83a66abfbc4")
+	)
+	(wire
+		(pts
+			(xy 78.74 191.77) (xy 78.74 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "815ecee2-cb8b-4680-9ea3-eb48e8a76969")
 	)
 	(wire
 		(pts
@@ -3463,6 +3589,26 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 168.91) (xy 78.74 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "857aeca6-ac61-4402-8234-1a91d0e67761")
+	)
+	(wire
+		(pts
+			(xy 99.06 120.65) (xy 99.06 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86c5bc96-814a-40c4-9545-1454b0d10913")
+	)
+	(wire
+		(pts
 			(xy 224.79 190.5) (xy 224.79 189.23)
 		)
 		(stroke
@@ -3470,6 +3616,16 @@
 			(type default)
 		)
 		(uuid "8704a0c1-4d06-4883-bfac-00ab4d757fe3")
+	)
+	(wire
+		(pts
+			(xy 78.74 168.91) (xy 99.06 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91679e97-2bf4-49e5-9dbb-8053a34025f4")
 	)
 	(wire
 		(pts
@@ -3493,6 +3649,26 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 125.73) (xy 68.58 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92a4e4d4-ac94-4d9c-8905-dc5476d03d83")
+	)
+	(wire
+		(pts
+			(xy 53.34 151.13) (xy 53.34 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a513a5f1-427d-465f-9b1c-6dc3ee2d76af")
+	)
+	(wire
+		(pts
 			(xy 99.06 137.16) (xy 99.06 143.51)
 		)
 		(stroke
@@ -3500,6 +3676,16 @@
 			(type default)
 		)
 		(uuid "a6fa6650-1d60-4e81-995c-a6c9de5d6e58")
+	)
+	(wire
+		(pts
+			(xy 78.74 185.42) (xy 99.06 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abd0e4fb-2f7a-47b4-ac82-357c98573d62")
 	)
 	(wire
 		(pts
@@ -3520,6 +3706,16 @@
 			(type default)
 		)
 		(uuid "b68eb988-9fb8-4998-9d11-434dda73663d")
+	)
+	(wire
+		(pts
+			(xy 78.74 175.26) (xy 78.74 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbe8ebcd-6331-4930-ba22-994c2b2c8d47")
 	)
 	(wire
 		(pts
@@ -3563,6 +3759,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 158.75) (xy 100.33 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccb590e6-f4bd-4319-9937-9d4c38ddb743")
+	)
+	(wire
+		(pts
 			(xy 78.74 143.51) (xy 78.74 146.05)
 		)
 		(stroke
@@ -3570,6 +3776,36 @@
 			(type default)
 		)
 		(uuid "d2145cf0-a773-4fa1-869f-88de39d78166")
+	)
+	(wire
+		(pts
+			(xy 99.06 200.66) (xy 99.06 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d45db5c8-4d49-4b4d-a1df-d15883e963e7")
+	)
+	(wire
+		(pts
+			(xy 80.01 152.4) (xy 80.01 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5100cd6-610f-4a51-8050-257397c5743a")
+	)
+	(wire
+		(pts
+			(xy 68.58 123.19) (xy 78.74 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d56b1c31-e1ae-490a-a003-6bb66b26ac62")
 	)
 	(wire
 		(pts
@@ -3590,6 +3826,26 @@
 			(type default)
 		)
 		(uuid "eaf1f580-05ba-46f2-9318-699fc132311e")
+	)
+	(wire
+		(pts
+			(xy 33.02 144.78) (xy 33.02 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ece23b7e-d462-461e-8bdd-d1ee1b440f88")
+	)
+	(wire
+		(pts
+			(xy 78.74 120.65) (xy 99.06 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbdb5078-60e8-46be-aa59-0dfa0cb95d97")
 	)
 	(label "MOSFET+"
 		(at 40.64 242.57 90)
@@ -4099,7 +4355,7 @@
 	)
 	(global_label "NEG_IN"
 		(shape input)
-		(at 50.8 167.64 180)
+		(at 78.74 171.45 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4109,7 +4365,7 @@
 		)
 		(uuid "1a03bf29-0172-47b5-9c70-612fcac00374")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 41.1624 167.64 0)
+			(at 69.1024 171.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4121,7 +4377,7 @@
 	)
 	(global_label "V63A"
 		(shape input)
-		(at 50.8 177.8 180)
+		(at 78.74 203.2 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4131,7 +4387,7 @@
 		)
 		(uuid "1bc937af-9149-49e7-8b2d-6107076489c7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.2186 177.8 0)
+			(at 71.1586 203.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4187,7 +4443,7 @@
 	)
 	(global_label "FIL_NEG"
 		(shape input)
-		(at 50.8 175.26 180)
+		(at 78.74 189.23 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4197,7 +4453,7 @@
 		)
 		(uuid "2fd31ca2-7769-4075-947c-f1404e29ae75")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.3762 175.26 0)
+			(at 68.3162 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4253,7 +4509,7 @@
 	)
 	(global_label "FIL_OUT"
 		(shape input)
-		(at 50.8 152.4 180)
+		(at 33.02 151.13 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4263,7 +4519,7 @@
 		)
 		(uuid "6051a4ac-48c4-4f3a-9a98-469e2a9c0c69")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.4971 152.4 0)
+			(at 22.7171 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4385,7 +4641,7 @@
 	)
 	(global_label "MOSFET+"
 		(shape input)
-		(at 50.8 160.02 180)
+		(at 80.01 157.48 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4395,7 +4651,7 @@
 		)
 		(uuid "ddbce72b-cc00-4b50-9ad4-d5fb87474445")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 39.0458 160.02 0)
+			(at 68.2558 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4934,6 +5190,132 @@
 		)
 	)
 	(symbol
+		(lib_id "TSM_sym_Library:8191-SEMS")
+		(at 33.02 151.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "27cd6715-5080-4587-987e-3090d4d975a6")
+		(property "Reference" "J10"
+			(at 43.18 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "8191-SEMS"
+			(at 43.18 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "8191SEMS"
+			(at 49.53 246.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 346.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Screws & Fasteners SCREW TERM W/SEMS SCREW-LOOSE"
+			(at 33.02 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "6.56"
+			(at 49.53 546.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "534-8191-SEMS"
+			(at 49.53 646.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Keystone-Electronics/8191-SEMS?qs=LDXARy4xNQuY13qpJgUqOA%3D%3D"
+			(at 49.53 746.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Keystone Electronics"
+			(at 49.53 846.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "8191-SEMS"
+			(at 49.53 946.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "84099953-7fe6-4c1b-9bab-3172e80909b2")
+		)
+		(pin "1"
+			(uuid "cb3dfdcf-8410-4b0b-bd22-37b0f6de10e0")
+		)
+		(pin "4"
+			(uuid "3724e588-86cf-4ada-aa6e-fc13a3790288")
+		)
+		(pin "3"
+			(uuid "425193f3-5b9a-4565-9adb-04367b02c384")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 119.38 240.03 0)
 		(unit 1)
@@ -5308,6 +5690,258 @@
 			(project "psu"
 				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
 					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TSM_sym_Library:8191-SEMS")
+		(at 78.74 191.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "390645e4-118b-4342-80d2-d0174356305b")
+		(property "Reference" "J7"
+			(at 88.9 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "8191-SEMS"
+			(at 88.9 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "8191SEMS"
+			(at 95.25 286.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 386.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Screws & Fasteners SCREW TERM W/SEMS SCREW-LOOSE"
+			(at 78.74 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "6.56"
+			(at 95.25 586.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "534-8191-SEMS"
+			(at 95.25 686.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Keystone-Electronics/8191-SEMS?qs=LDXARy4xNQuY13qpJgUqOA%3D%3D"
+			(at 95.25 786.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Keystone Electronics"
+			(at 95.25 886.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "8191-SEMS"
+			(at 95.25 986.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1127f4e8-dbc7-48da-a54a-f5433d56e0ce")
+		)
+		(pin "1"
+			(uuid "f2aeb872-1f8d-459a-a6d9-432584fe9b2e")
+		)
+		(pin "4"
+			(uuid "98814f02-006d-4c43-a59b-f490efcb8078")
+		)
+		(pin "3"
+			(uuid "aed9229a-3011-4172-a0bb-5847426a068e")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TSM_sym_Library:8191-SEMS")
+		(at 78.74 127 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3d2ce231-6612-4b62-8f35-93f9ac35843b")
+		(property "Reference" "J8"
+			(at 88.9 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "8191-SEMS"
+			(at 88.9 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "8191SEMS"
+			(at 95.25 221.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 321.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Screws & Fasteners SCREW TERM W/SEMS SCREW-LOOSE"
+			(at 78.74 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "6.56"
+			(at 95.25 521.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "534-8191-SEMS"
+			(at 95.25 621.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Keystone-Electronics/8191-SEMS?qs=LDXARy4xNQuY13qpJgUqOA%3D%3D"
+			(at 95.25 721.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Keystone Electronics"
+			(at 95.25 821.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "8191-SEMS"
+			(at 95.25 921.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ce5094a3-b954-4b90-bf15-541b1e509922")
+		)
+		(pin "1"
+			(uuid "505b6574-bad5-4824-b799-0c40b5d6c1b9")
+		)
+		(pin "4"
+			(uuid "963a2c4f-9740-4478-a0c3-904a92453543")
+		)
+		(pin "3"
+			(uuid "8fd77c0a-f909-427e-a381-3a697360c129")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -6369,35 +7003,33 @@
 		)
 	)
 	(symbol
-		(lib_id "TSM_sym_Library:1546833-2")
-		(at 50.8 152.4 0)
+		(lib_id "TSM_sym_Library:8191-SEMS")
+		(at 78.74 175.26 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "77ac8e08-3dd5-479c-8a24-ff7ccabc299d")
-		(property "Reference" "J18"
-			(at 67.31 152.3999 0)
+		(uuid "81d37019-404a-4d99-b89e-7fb5ec4f6079")
+		(property "Reference" "J6"
+			(at 88.9 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "45/2A3/300B Filament"
-			(at 67.31 154.9399 0)
+		(property "Value" "8191-SEMS"
+			(at 88.9 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "TSE:15468332"
-			(at 67.31 247.32 0)
+		(property "Footprint" "8191SEMS"
+			(at 95.25 270.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6407,7 +7039,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 347.32 0)
+			(at 95.25 370.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6416,8 +7048,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Body Features: Product Orientation Vertical | Barrier Strip Style Tri-Barrier | Primary Product Color Black | Configuration Features: Number of Levels 1 | Number of Positions 2 | Number of Rows 1 | Contact Features: PCB Contact Termination Area Plating Material Tin | Contact Base Material Copper Alloy | Contact Current Rating (Max) 15 AMP | Dimensions: Product Length .75 INCH | Product Length 19.05 MM | Wire Size .3  2 MMSQ | Wire Size 22  14 AWG | Electrical Characteristics: Operating Voltage 300 V |"
-			(at 50.8 152.4 0)
+		(property "Description" "Screws & Fasteners SCREW TERM W/SEMS SCREW-LOOSE"
+			(at 78.74 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6425,18 +7057,8 @@
 				(hide yes)
 			)
 		)
-		(property "Height" "17.653"
-			(at 67.31 547.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "571-1546833-2"
-			(at 67.31 647.32 0)
+		(property "Height" "6.56"
+			(at 95.25 570.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6445,8 +7067,8 @@
 				(hide yes)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/1546833-2?qs=kSbAZawwBnzlcO9Db9CPjg%3D%3D"
-			(at 67.31 747.32 0)
+		(property "Mouser Part Number" "534-8191-SEMS"
+			(at 95.25 670.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6455,8 +7077,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "TE Connectivity"
-			(at 67.31 847.32 0)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Keystone-Electronics/8191-SEMS?qs=LDXARy4xNQuY13qpJgUqOA%3D%3D"
+			(at 95.25 770.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6465,8 +7087,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "1546833-2"
-			(at 67.31 947.32 0)
+		(property "Manufacturer_Name" "Keystone Electronics"
+			(at 95.25 870.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6475,16 +7097,32 @@
 				(hide yes)
 			)
 		)
-		(pin "1"
-			(uuid "e412b232-f80a-4d07-9c19-72ba4ab72252")
+		(property "Manufacturer_Part_Number" "8191-SEMS"
+			(at 95.25 970.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
 		)
 		(pin "2"
-			(uuid "37903602-b722-49f6-8801-1c142e908247")
+			(uuid "0cafd315-f46b-4ea1-a2bf-fb4fdaa9fdb0")
+		)
+		(pin "1"
+			(uuid "6bfcdf1a-63ba-4c2c-997f-72efa08742e0")
+		)
+		(pin "4"
+			(uuid "441336d0-67b7-42f8-bb89-c444219bbc8d")
+		)
+		(pin "3"
+			(uuid "327cedaa-ce6d-43e2-b873-7bb908053e6f")
 		)
 		(instances
-			(project ""
+			(project "tubelab_tse-ii_ps"
 				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
-					(reference "J18")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -7092,73 +7730,6 @@
 		)
 	)
 	(symbol
-		(lib_name "GND_1")
-		(lib_id "power:GND")
-		(at 50.8 154.94 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a4bbcc75-eb87-46e3-9651-754058761155")
-		(property "Reference" "#PWR020"
-			(at 50.8 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 50.8 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 50.8 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 50.8 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4a1aed83-9f4e-4b93-984a-ff2a26640e88")
-		)
-		(instances
-			(project ""
-				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
-					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "R_2")
 		(lib_id "Device:R")
 		(at 220.98 189.23 90)
@@ -7474,73 +8045,6 @@
 			(project "psu"
 				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
 					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "GND_1")
-		(lib_id "power:GND")
-		(at 50.8 162.56 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b04f3b54-2b1c-42cd-bbbb-3aed8a8be25a")
-		(property "Reference" "#PWR023"
-			(at 50.8 168.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 50.8 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 50.8 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 50.8 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "87e77e83-fb02-4d08-8aa6-2e4017ae5583")
-		)
-		(instances
-			(project "tubelab_tse-ii_ps"
-				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
-					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -7903,6 +8407,132 @@
 		)
 	)
 	(symbol
+		(lib_id "TSM_sym_Library:8191-SEMS")
+		(at 80.01 158.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ca8800a1-a164-465e-87ce-2db052d4c75f")
+		(property "Reference" "J5"
+			(at 90.17 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "8191-SEMS"
+			(at 90.17 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "8191SEMS"
+			(at 96.52 253.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 353.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Screws & Fasteners SCREW TERM W/SEMS SCREW-LOOSE"
+			(at 80.01 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "6.56"
+			(at 96.52 553.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "534-8191-SEMS"
+			(at 96.52 653.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Keystone-Electronics/8191-SEMS?qs=LDXARy4xNQuY13qpJgUqOA%3D%3D"
+			(at 96.52 753.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Keystone Electronics"
+			(at 96.52 853.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "8191-SEMS"
+			(at 96.52 953.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f09b82c3-4ab6-45cc-9581-595638e78ac9")
+		)
+		(pin "1"
+			(uuid "8a23c107-5158-460b-b023-87549d00cb78")
+		)
+		(pin "4"
+			(uuid "721442a6-eda4-4741-8bff-277b8734e9ae")
+		)
+		(pin "3"
+			(uuid "dab11e13-a81d-4680-a6c6-b9b734fb62e0")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 124.46 123.19 0)
 		(unit 1)
@@ -7959,128 +8589,6 @@
 			(project "psu"
 				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
 					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "TSM_sym_Library:1546833-2")
-		(at 50.8 160.02 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cd5bcfc8-4c98-4bf5-b3d6-d14496f6da0d")
-		(property "Reference" "J21"
-			(at 67.31 160.0199 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MOSFET+"
-			(at 67.31 162.5599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TSE:15468332"
-			(at 67.31 254.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 354.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "Body Features: Product Orientation Vertical | Barrier Strip Style Tri-Barrier | Primary Product Color Black | Configuration Features: Number of Levels 1 | Number of Positions 2 | Number of Rows 1 | Contact Features: PCB Contact Termination Area Plating Material Tin | Contact Base Material Copper Alloy | Contact Current Rating (Max) 15 AMP | Dimensions: Product Length .75 INCH | Product Length 19.05 MM | Wire Size .3  2 MMSQ | Wire Size 22  14 AWG | Electrical Characteristics: Operating Voltage 300 V |"
-			(at 50.8 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "17.653"
-			(at 67.31 554.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "571-1546833-2"
-			(at 67.31 654.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/1546833-2?qs=kSbAZawwBnzlcO9Db9CPjg%3D%3D"
-			(at 67.31 754.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "TE Connectivity"
-			(at 67.31 854.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "1546833-2"
-			(at 67.31 954.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "7063e17d-54fa-4ff4-a8e5-a10d19f94611")
-		)
-		(pin "2"
-			(uuid "fa95c3ce-1dfd-48bd-bea6-7161964b3779")
-		)
-		(instances
-			(project "tubelab_tse-ii_ps"
-				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
-					(reference "J21")
 					(unit 1)
 				)
 			)
@@ -8147,128 +8655,6 @@
 			(project "psu"
 				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
 					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "TSM_sym_Library:1546833-2")
-		(at 50.8 175.26 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d9790858-091d-4dc2-898c-bd717d460ced")
-		(property "Reference" "J22"
-			(at 67.31 175.2599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "6.3 Filament"
-			(at 67.31 177.7999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TSE:15468332"
-			(at 67.31 270.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 370.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "Body Features: Product Orientation Vertical | Barrier Strip Style Tri-Barrier | Primary Product Color Black | Configuration Features: Number of Levels 1 | Number of Positions 2 | Number of Rows 1 | Contact Features: PCB Contact Termination Area Plating Material Tin | Contact Base Material Copper Alloy | Contact Current Rating (Max) 15 AMP | Dimensions: Product Length .75 INCH | Product Length 19.05 MM | Wire Size .3  2 MMSQ | Wire Size 22  14 AWG | Electrical Characteristics: Operating Voltage 300 V |"
-			(at 50.8 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "17.653"
-			(at 67.31 570.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "571-1546833-2"
-			(at 67.31 670.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/1546833-2?qs=kSbAZawwBnzlcO9Db9CPjg%3D%3D"
-			(at 67.31 770.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "TE Connectivity"
-			(at 67.31 870.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "1546833-2"
-			(at 67.31 970.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d025ed6c-8cd3-4ee5-ad37-e73d38cdb6ea")
-		)
-		(pin "2"
-			(uuid "ed8ec0e8-9797-40d6-9950-95d361038aa7")
-		)
-		(instances
-			(project "tubelab_tse-ii_ps"
-				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
-					(reference "J22")
 					(unit 1)
 				)
 			)
@@ -8494,73 +8880,6 @@
 		)
 	)
 	(symbol
-		(lib_name "GND_1")
-		(lib_id "power:GND")
-		(at 50.8 170.18 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e241848d-6e07-43a5-b861-c3a28116d3ea")
-		(property "Reference" "#PWR022"
-			(at 50.8 176.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 50.8 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 50.8 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 50.8 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "dbaeaa6f-5b1d-484c-a654-fb66c3df5281")
-		)
-		(instances
-			(project "tubelab_tse-ii_ps"
-				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
-					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 149.86 106.68 90)
 		(unit 1)
@@ -8693,128 +9012,6 @@
 		)
 	)
 	(symbol
-		(lib_id "TSM_sym_Library:1546833-2")
-		(at 50.8 167.64 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e7630225-5709-4f37-b870-8eb382b33433")
-		(property "Reference" "J20"
-			(at 67.31 167.6399 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "B-"
-			(at 67.31 170.1799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TSE:15468332"
-			(at 67.31 262.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 362.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "Body Features: Product Orientation Vertical | Barrier Strip Style Tri-Barrier | Primary Product Color Black | Configuration Features: Number of Levels 1 | Number of Positions 2 | Number of Rows 1 | Contact Features: PCB Contact Termination Area Plating Material Tin | Contact Base Material Copper Alloy | Contact Current Rating (Max) 15 AMP | Dimensions: Product Length .75 INCH | Product Length 19.05 MM | Wire Size .3  2 MMSQ | Wire Size 22  14 AWG | Electrical Characteristics: Operating Voltage 300 V |"
-			(at 50.8 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Height" "17.653"
-			(at 67.31 562.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Part Number" "571-1546833-2"
-			(at 67.31 662.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/TE-Connectivity/1546833-2?qs=kSbAZawwBnzlcO9Db9CPjg%3D%3D"
-			(at 67.31 762.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "TE Connectivity"
-			(at 67.31 862.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "1546833-2"
-			(at 67.31 962.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "364ec893-f8b9-4ebd-b369-ba3c9ac3634b")
-		)
-		(pin "2"
-			(uuid "342b5d41-0ba1-4aa7-ab48-bd214d9d0a03")
-		)
-		(instances
-			(project "tubelab_tse-ii_ps"
-				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
-					(reference "J20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 55.88 246.38 0)
 		(unit 1)
@@ -8941,6 +9138,199 @@
 			(project "psu"
 				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
 					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "GND_1")
+		(lib_id "power:GND")
+		(at 68.58 125.73 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f26aaf2b-28ac-44c9-8931-bb2929e3f956")
+		(property "Reference" "#PWR019"
+			(at 68.58 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 68.58 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 68.58 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 68.58 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3aa9361e-e2db-4673-83c8-495f4e06efd3")
+		)
+		(instances
+			(project ""
+				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "TSM_sym_Library:8191-SEMS")
+		(at 78.74 207.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f4954e7a-5056-4aa9-bd28-fddd283d7972")
+		(property "Reference" "J9"
+			(at 88.9 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "8191-SEMS"
+			(at 88.9 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "8191SEMS"
+			(at 95.25 301.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 95.25 401.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Screws & Fasteners SCREW TERM W/SEMS SCREW-LOOSE"
+			(at 78.74 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "6.56"
+			(at 95.25 601.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "534-8191-SEMS"
+			(at 95.25 701.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Keystone-Electronics/8191-SEMS?qs=LDXARy4xNQuY13qpJgUqOA%3D%3D"
+			(at 95.25 801.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "Keystone Electronics"
+			(at 95.25 901.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "8191-SEMS"
+			(at 95.25 1001.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1c9990af-c1c3-4c04-98d6-bc023c329e00")
+		)
+		(pin "1"
+			(uuid "bb6ab68c-66c1-4021-b36f-1cce4082b3ef")
+		)
+		(pin "4"
+			(uuid "26acf31a-d234-49ec-99fd-128a86f67d41")
+		)
+		(pin "3"
+			(uuid "76f62f35-5a5c-4179-b06d-75e3635e2e9e")
+		)
+		(instances
+			(project "tubelab_tse-ii_ps"
+				(path "/6f0c1e2a-3b4d-4e5f-8a9b-0c1d2e3f4a5b"
+					(reference "J9")
 					(unit 1)
 				)
 			)
