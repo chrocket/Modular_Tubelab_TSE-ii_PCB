@@ -2942,6 +2942,12 @@
 		(uuid "6e768706-154c-4fdb-b834-e1668095988b")
 	)
 	(junction
+		(at 120.65 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "739d10c7-6901-45e9-bfda-fe3a84220a0e")
+	)
+	(junction
 		(at 182.88 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2954,10 +2960,22 @@
 		(uuid "79b63733-3c00-48f0-8343-10cb76fdcdb3")
 	)
 	(junction
+		(at 39.37 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f2b73fd-7faf-451c-b3d9-3ffa404fdb73")
+	)
+	(junction
 		(at 307.34 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8650cf8f-2bb3-4796-9ac9-b4b961eecbdb")
+	)
+	(junction
+		(at 97.79 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "887232bd-6147-497d-b14b-9e3496f31097")
 	)
 	(junction
 		(at 283.21 73.66)
@@ -2970,6 +2988,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aaebbca8-999a-4bd1-90df-845317b686d4")
+	)
+	(junction
+		(at 33.02 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b2fae588-bbbf-4106-a380-df14792aa208")
 	)
 	(junction
 		(at 223.52 43.18)
@@ -3085,6 +3109,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 125.73) (xy 120.65 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "142e7c26-9b72-455e-a3c2-d3c91d9e2037")
+	)
+	(wire
+		(pts
 			(xy 121.92 180.34) (xy 137.16 180.34)
 		)
 		(stroke
@@ -3092,6 +3126,16 @@
 			(type default)
 		)
 		(uuid "14ee30ba-e697-4f3d-beaa-e18f1dc41362")
+	)
+	(wire
+		(pts
+			(xy 39.37 144.78) (xy 48.26 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1700b52c-e086-4d46-b2bc-46d8efbd1495")
 	)
 	(wire
 		(pts
@@ -3415,7 +3459,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 124.46) (xy 97.79 130.81)
+			(xy 97.79 124.46) (xy 97.79 128.27)
 		)
 		(stroke
 			(width 0)
@@ -3505,7 +3549,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 124.46) (xy 120.65 127)
+			(xy 120.65 124.46) (xy 120.65 125.73)
 		)
 		(stroke
 			(width 0)
@@ -3545,7 +3589,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 144.78) (xy 48.26 144.78)
+			(xy 27.94 144.78) (xy 39.37 144.78)
 		)
 		(stroke
 			(width 0)
@@ -3825,6 +3869,16 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 147.32) (xy 40.64 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9050d55-f937-4c0f-8a8e-8b0850e102a7")
+	)
+	(wire
+		(pts
 			(xy 109.22 86.36) (xy 109.22 93.98)
 		)
 		(stroke
@@ -3955,7 +4009,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 147.32) (xy 40.64 147.32)
+			(xy 27.94 147.32) (xy 33.02 147.32)
 		)
 		(stroke
 			(width 0)
@@ -4042,6 +4096,16 @@
 			(type default)
 		)
 		(uuid "fb1408e4-4e45-49fe-9c5b-39b7f07d4c85")
+	)
+	(wire
+		(pts
+			(xy 97.79 128.27) (xy 97.79 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb633dd4-9495-4d3e-9b73-2bb73862c097")
 	)
 	(wire
 		(pts
@@ -4361,6 +4425,73 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 33.02 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "06878df0-c06e-47d3-a195-b146e4bf5368")
+		(property "Reference" "TP10"
+			(at 35.56 142.7479 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Gnd"
+			(at 35.56 145.2879 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5010-5014_Multipurpose"
+			(at 38.1 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 38.1 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 33.02 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "68f15329-0937-4317-b971-5e337ef01630")
+		)
+		(instances
+			(project ""
+				(path "/a0000000-0000-0000-0000-000000000000"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Screw_Terminal_01x03")
 		(at 22.86 147.32 180)
 		(unit 1)
@@ -4634,6 +4765,71 @@
 			(project "tubelab_tse-ii_1ch"
 				(path "/a0000000-0000-0000-0000-000000000000"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 97.79 128.27 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43cb8759-2004-4d24-bcc5-b412227b4154")
+		(property "Reference" "TP8"
+			(at 94.488 123.19 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "6.3"
+			(at 94.488 125.73 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5010-5014_Multipurpose"
+			(at 97.79 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 97.79 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 97.79 128.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6beb6a00-a84e-45d7-9164-63e6b944eaf8")
+		)
+		(instances
+			(project ""
+				(path "/a0000000-0000-0000-0000-000000000000"
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -5405,7 +5601,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CL-21 inrush"
+		(property "Value" "CL-210 inrush"
 			(at 100.33 135.8899 0)
 			(effects
 				(font
@@ -7409,7 +7605,7 @@
 				)
 			)
 		)
-		(property "Value" "CL-21 inrush"
+		(property "Value" "CL-110"
 			(at 260.35 133.35 90)
 			(effects
 				(font
@@ -7596,6 +7792,140 @@
 			(project ""
 				(path "/a0000000-0000-0000-0000-000000000000"
 					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 120.65 125.73 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "db80a707-4aee-4e22-b740-6e2027ade05e")
+		(property "Reference" "TP7"
+			(at 125.73 124.4599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "6.3V"
+			(at 125.73 126.9999 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5010-5014_Multipurpose"
+			(at 120.65 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 120.65 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 120.65 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9f35f29e-2e41-4631-ae65-b561236dcd28")
+		)
+		(instances
+			(project ""
+				(path "/a0000000-0000-0000-0000-000000000000"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 39.37 144.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e3720a95-42b4-47b3-8d85-6a40225dafc4")
+		(property "Reference" "TP9"
+			(at 41.91 140.2079 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "In"
+			(at 41.91 142.7479 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5010-5014_Multipurpose"
+			(at 44.45 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 44.45 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 39.37 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ae8ce074-69c4-4fe6-82e3-77005ad701ea")
+		)
+		(instances
+			(project ""
+				(path "/a0000000-0000-0000-0000-000000000000"
+					(reference "TP9")
 					(unit 1)
 				)
 			)

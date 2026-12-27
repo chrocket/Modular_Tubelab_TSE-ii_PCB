@@ -3453,7 +3453,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 116.84) (xy 182.88 118.11)
+			(xy 182.88 115.57) (xy 182.88 118.11)
 		)
 		(stroke
 			(width 0)
@@ -3473,7 +3473,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 116.84) (xy 182.88 116.84)
+			(xy 175.26 115.57) (xy 182.88 115.57)
 		)
 		(stroke
 			(width 0)
@@ -6190,7 +6190,7 @@
 				)
 			)
 		)
-		(property "Value" "CL21"
+		(property "Value" "CL110"
 			(at 209.55 204.47 90)
 			(effects
 				(font
@@ -7177,7 +7177,7 @@
 				)
 			)
 		)
-		(property "Value" "CL-80"
+		(property "Value" "CL-140"
 			(at 220.98 185.42 90)
 			(effects
 				(font
