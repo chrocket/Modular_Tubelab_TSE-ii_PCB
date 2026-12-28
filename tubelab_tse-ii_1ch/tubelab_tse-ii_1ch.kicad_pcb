@@ -10629,7 +10629,7 @@
 			(net 4 "Net-(J4-Pin_1)")
 			(pinfunction "Pin_1")
 			(pintype "passive")
-			(uuid "b3739ee8-6e37-4b54-9098-2a343c6b72b1")
+			(uuid "9475e5e8-a954-4a3b-ae96-66d1fef88525")
 		)
 		(embedded_fonts no)
 		(model "${KICAD9_3DMODEL_DIR}/TerminalBlock_MetzConnect.3dshapes/TerminalBlock_MetzConnect_360272_1x01_Horizontal_ScrewM2.6.wrl"
@@ -12817,7 +12817,7 @@
 			(net 5 "Net-(J5-Pin_1)")
 			(pinfunction "Pin_1")
 			(pintype "passive")
-			(uuid "20ef5bfa-fa85-4dea-81d7-0b5bbd7618ec")
+			(uuid "d8b9fec6-4cf8-4799-9d6c-01c97bdb0387")
 		)
 		(embedded_fonts no)
 		(model "${KICAD9_3DMODEL_DIR}/TerminalBlock_MetzConnect.3dshapes/TerminalBlock_MetzConnect_360272_1x01_Horizontal_ScrewM2.6.wrl"
@@ -13531,6 +13531,19 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "57917739-8c6d-45cb-afcd-a49b9210c281")
+	)
+	(gr_text "Coupling cap on back"
+		(at 55.5 111 90)
+		(layer "F.SilkS")
+		(uuid "8c19b65f-f9f3-43fa-949f-fcbd7dc7d422")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
 	)
 	(segment
 		(start 72.8 33.51)
