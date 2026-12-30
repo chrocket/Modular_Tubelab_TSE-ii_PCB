@@ -2171,7 +2171,7 @@
 			)
 		)
 		(property "Value" "In"
-			(at 0 2.75 0)
+			(at 3.5 -0.5 0)
 			(layer "F.Fab")
 			(uuid "0c75a129-c0c0-4c50-bd54-495997381f95")
 			(effects
@@ -10920,7 +10920,7 @@
 		(descr "Keystone THM Multipurpose Test Point 5010-5014, http://www.keyelco.com/product-pdf.cfm?p=1319")
 		(tags "Through Hole Mount Test Points")
 		(property "Reference" "TP2"
-			(at 0 -2.75 0)
+			(at 1.04 -4.5 0)
 			(layer "F.SilkS")
 			(uuid "398fe8c5-9fa0-40bb-bea9-424ec6170e1a")
 			(effects
@@ -13532,10 +13532,166 @@
 		(layer "Edge.Cuts")
 		(uuid "57917739-8c6d-45cb-afcd-a49b9210c281")
 	)
+	(gr_text "MOSFET+"
+		(at 50 91 0)
+		(layer "F.SilkS")
+		(uuid "104e9785-9ca1-4862-8b0d-7641e49a5bc4")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "GND"
+		(at 103 157 0)
+		(layer "F.SilkS")
+		(uuid "2d810928-45af-4d43-8d93-a87c8623c499")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Bias"
+		(at 57 46.5 90)
+		(layer "F.SilkS")
+		(uuid "2e6f4307-2ac2-4082-a31b-3fe884105b25")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "6.3"
+		(at 50.5 138 0)
+		(layer "F.SilkS")
+		(uuid "3235e981-c78d-4dab-a037-373f105dec84")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Signal"
+		(at 92 158 0)
+		(layer "F.SilkS")
+		(uuid "4b5f0e5c-1583-4618-bfa7-65ca1c1cce60")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "B-"
+		(at 49.5 106 0)
+		(layer "F.SilkS")
+		(uuid "56e57945-393f-4b1f-bed7-edf1d270159d")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "Coupling cap on back"
 		(at 55.5 111 90)
 		(layer "F.SilkS")
 		(uuid "8c19b65f-f9f3-43fa-949f-fcbd7dc7d422")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "GND"
+		(at 49 64.5 0)
+		(layer "F.SilkS")
+		(uuid "acf4847c-dedd-43ec-9b05-73ff0e65f7bf")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "B+"
+		(at 49 38 0)
+		(layer "F.SilkS")
+		(uuid "b09f09e1-0b82-46a5-ac64-1e2ff58f0edb")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "6.3"
+		(at 59.5 144 0)
+		(layer "F.SilkS")
+		(uuid "b367fddb-3d50-46b4-b4a6-7779ac51445c")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "6.3"
+		(at 74.5 146 0)
+		(layer "F.SilkS")
+		(uuid "ca123af5-b0c4-4970-b4fe-7d9b6e42ad57")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "6.3"
+		(at 50 120 0)
+		(layer "F.SilkS")
+		(uuid "ca9608cc-1f99-46fc-bbb8-fd0d7071b0f0")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "FIL"
+		(at 50.5 52.5 0)
+		(layer "F.SilkS")
+		(uuid "f7cd6c60-a910-4494-8484-e85d8922fb89")
 		(effects
 			(font
 				(size 1.5 1.5)
