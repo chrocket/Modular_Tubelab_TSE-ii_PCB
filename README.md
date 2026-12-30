@@ -39,7 +39,7 @@ Splits TSE-ii board into single channel pcb's and a ps pcb. This allows the opti
 * CH-8 Jumper scheme for 2.5/5 v selection
 * CH-9 Adding a resistor via terminal to be able to adjust rectifier 5V
 * CH-10 Removing R4 (assume will always use a choke)
-* CH-11 Adding a terminal block across C6 to allow for boutique rectifier capacitor
+* CH-11 Adding a terminal block across C4 to allow for boutique rectifier capacitor
 
 
 
@@ -52,5 +52,4 @@ Splits TSE-ii board into single channel pcb's and a ps pcb. This allows the opti
 2026/12/24 - initial layout
 
 2026/12/23 - Removed B- inrush (not needed);  Added fuse clips for OPT
-
 
