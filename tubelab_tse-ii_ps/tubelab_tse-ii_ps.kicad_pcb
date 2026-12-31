@@ -38944,6 +38944,82 @@
 			(justify left bottom)
 		)
 	)
+	(dimension
+		(type orthogonal)
+		(layer "User.1")
+		(uuid "8d5542a6-6251-4692-953b-b76fec369c07")
+		(pts
+			(xy 260 20) (xy 260 160)
+		)
+		(height 11.5)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "140"
+			(at 270.35 90 90)
+			(layer "User.1")
+			(uuid "8d5542a6-6251-4692-953b-b76fec369c07")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "User.1")
+		(uuid "b0a69b79-c416-41f9-9aa9-e57ee667b831")
+		(pts
+			(xy 260 160) (xy 100 160)
+		)
+		(height 14.5)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "160"
+			(at 180 173.35 0)
+			(layer "User.1")
+			(uuid "b0a69b79-c416-41f9-9aa9-e57ee667b831")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
 	(segment
 		(start 164.45 49.945)
 		(end 166.15 49.945)
